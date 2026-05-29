@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>matcha — the image</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #f4ece1;
+      --amber: #e2895a;
+      --dusk: #7a5a52;
+      --matcha: #8aa06b;
+      --ink: #2e2522;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(226,137,90,0.22) 0%, rgba(244,236,225,0) 55%),
+        var(--cream);
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+
+    .wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 5rem 2rem 6rem;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+
+    .mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.3em;
+      font-weight: 300;
+    }
+
+    .back {
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--dusk);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    .back:hover { border-color: var(--dusk); }
+
+    .lede {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+      margin-bottom: 1.5rem;
+    }
+    .lede em { font-style: italic; color: var(--amber); }
+
+    .intro {
+      max-width: 56ch;
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: var(--dusk);
+      margin-bottom: 3.5rem;
+    }
+
+    /* The AI-generated image, framed like a print */
+    .frame {
+      position: relative;
+      display: inline-block;
+      padding: 14px;
+      background: #fff;
+      box-shadow: 0 30px 60px -20px rgba(46,37,34,0.4);
+      border-radius: 2px;
+      transform: rotate(-1deg);
+      transition: transform 0.6s ease;
+    }
+    .frame:hover { transform: rotate(0deg) scale(1.01); }
+
+    .frame img {
+      display: block;
+      max-width: 100%;
+      width: 420px;
+      height: auto;
+      border-radius: 1px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3.5rem;
+      align-items: center;
+      margin: 1rem 0 4rem;
+    }
+
+    .caption {
+      flex: 1;
+      min-width: 240px;
+    }
+    .caption h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: 1.6rem;
+      margin-bottom: 0.8rem;
+    }
+    .caption p {
+      font-weight: 300;
+      color: var(--dusk);
+      font-size: 0.98rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.66rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--matcha);
+      border: 1px solid var(--matcha);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.4rem;
+    }
+
+    .footer-cta {
+      margin-top: 2rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(122,90,82,0.2);
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-decoration: none;
+      padding: 1rem 2.4rem;
+      border-radius: 999px;
+      background: var(--ink);
+      transition: all 0.4s ease;
+    }
+    .btn:hover { background: var(--amber); letter-spacing: 0.38em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span class="mark">matcha</span>
+      <a class="back" href="index.html">← back</a>
+    </div>
+
+    <span class="tag">AI-generated image</span>
+    <h1 class="lede">A bowl of green, held against a <em>fading sun</em>.</h1>
+    <p class="intro">
+      Beyond the looping video, here is the still image generated for this project —
+      a single bowl of matcha resting on a ledge as the sun sets over the sea. It captures
+      the same calm the video moves through: warmth, stillness, and the moment just before dusk.
+    </p>
+
+    <div class="gallery">
+      <div class="frame">
+        <!-- The AI-generated picture -->
+        <img src="matcha.webp" alt="AI-generated image of a bowl of matcha at sunset over the sea" />
+      </div>
+      <div class="caption">
+        <h3>The still</h3>
+        <p>
+          Generated from a text prompt describing a ceramic bowl of matcha on a balcony
+          ledge, soft golden-hour light, and an ocean horizon. The palette — amber, cream,
+          and muted green — became the foundation for the whole site.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-cta">
+      <a class="btn" href="index.html">Return to the video</a>
+    </div>
+  </div>
+</body>
+</html>
